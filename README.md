@@ -2,7 +2,9 @@
 
 Portal web em PHP com login próprio que incorpora relatórios do Power BI (VGV e Leads).
 
-Tela de login: <img width="1697" height="1032" alt="image" src="https://github.com/user-attachments/assets/06c66f81-0a55-406a-9d72-66d4b00dde66" />
+Tela de login:
+
+<img width="1697" height="1032" alt="image" src="https://github.com/user-attachments/assets/06c66f81-0a55-406a-9d72-66d4b00dde66" />
 
 ## Objetivo
 
@@ -17,6 +19,7 @@ O custo de uma licença do Power BI para cada usuário inviabilizava liberar os 
 - Registro de acessos
 
 ## Download em Excel
+
 <img width="1919" height="1036" alt="dashboard2" src="https://github.com/user-attachments/assets/bad845ec-ad88-4835-b2fc-4627ea184071" />
 
 No painel, clique em **Baixar no Excel**, escolha a tabela e clique em **Baixar selecionado**.
@@ -29,11 +32,14 @@ No painel, clique em **Baixar no Excel**, escolha a tabela e clique em **Baixar 
 Os dados são consultados no modelo do Power BI com DAX e o arquivo `.xlsx` é montado pelo próprio PHP, sem biblioteca externa.
 
 ## Registro de acessos
+
 <img width="1902" height="302" alt="acessos" src="https://github.com/user-attachments/assets/fa346416-f75a-4e05-bd38-df5cb8c1bca8" />
 
 Em **Administração > Acessos** o administrador consulta os últimos 500 registros, com data, evento, usuário, e-mail, IP e detalhes.
-Logs: <img width="1876" height="279" alt="log" src="https://github.com/user-attachments/assets/e33c147b-ac86-4898-b956-124aca4d5098" />
 
+Logs:
+
+<img width="1876" height="279" alt="log" src="https://github.com/user-attachments/assets/e33c147b-ac86-4898-b956-124aca4d5098" />
 
 | Evento | Quando é gravado |
 |---|---|
